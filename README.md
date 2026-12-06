@@ -1,16 +1,37 @@
-# flag_quiz_app
+# Flag Quiz
 
-A new Flutter project.
+Flutter flag quiz with SQLite-backed randomized questions and a results screen.
 
-## Getting Started
+**Türkçe:** SQLite veritabanından rastgele bayrak soruları ve seçenekler getiren Flutter bilgi yarışması.
 
-This project is a starting point for a Flutter application.
+## Technology
 
-A few resources to get you started if this is your first Flutter project:
+Flutter · Dart · SQLite / sqflite
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## What it demonstrates
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Build five-question rounds from stored flag records.
+- Create multiple-choice answers using randomized incorrect options.
+- Track correct and incorrect answers and show a success percentage.
+
+## Getting started
+
+Use a Flutter SDK whose bundled Dart version satisfies `>=3.3.1 <4.0.0` (see `pubspec.yaml`). Start an Android emulator or connect an Android device; the SQLite integration is intended for mobile use. 
+
+```sh
+flutter pub get
+flutter run
+```
+
+Keep the asset folders in the repository; they are declared in `pubspec.yaml`.
+
+## Code map
+
+- [`lib/QuizScreen.dart`](<lib/QuizScreen.dart>): question and answer flow
+- [`lib/flagsdao.dart`](<lib/flagsdao.dart>): randomized SQLite queries
+- [`lib/ResultScreen.dart`](<lib/ResultScreen.dart>): round score
+- [`lib/VeritabaniYardimcisi.dart`](<lib/VeritabaniYardimcisi.dart>): database initialization
+
+## Current scope
+
+Local quiz prototype without online rankings or user accounts.
